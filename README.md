@@ -39,5 +39,14 @@ The runner assembles a temporary `+lts` package sandbox in `build/`
   (`validateConfig`).
 - Renaming any pinned cfg field, state field, or `computeForces` field
   is a **contract change** — see "Changing the contract" on the
-  [Contracts page](https://jyjh.github.io/lts/contracts/).
-- Details: <https://jyjh.github.io/lts/repo-split/>
+  [Contracts page](https://nusfsae.github.io/docs/lts/repos-contracts/contracts/).
+- Details: <https://nusfsae.github.io/docs/lts/workflow-governance/decision-log/>
+
+## Documentation
+
+All LTS documentation lives at <https://nusfsae.github.io/docs/lts/> (source: [`nusfsae/docs`](https://github.com/nusfsae/docs)):
+
+- [Aero component page](https://nusfsae.github.io/docs/lts/main-simulation/components/aero/)
+- [Component Contracts](https://nusfsae.github.io/docs/lts/repos-contracts/contracts/)
+- [Repositories & Sync](https://nusfsae.github.io/docs/lts/repos-contracts/repos/)
+- [Repository Split Plan & Decision Log](https://nusfsae.github.io/docs/lts/workflow-governance/decision-log/)
